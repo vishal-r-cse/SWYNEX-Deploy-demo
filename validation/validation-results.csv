@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,PASS - valid dataset accepted,PASS - dataset accepted,PASS,Rows checked: 24
+T02,Missing or empty input,FAIL - empty dataset rejected,PASS - empty dataset correctly rejected,PASS,['Input dataset is empty.']
+T03,Constraint violation,FAIL - negative requests rejected,PASS - negative requests correctly rejected,PASS,['requests contains negative values.']
